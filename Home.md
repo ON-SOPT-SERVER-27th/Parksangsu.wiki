@@ -1,6 +1,6 @@
-### 공간 등록
+### 공간 등록 POST : (Post)
 
-### 공간 조회 POST: (Post)
+### 공간 조회 GET: (Post)
 
 ### 선택된 공간 조회 GET: (Post)
 
