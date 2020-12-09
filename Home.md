@@ -1,8 +1,23 @@
 # Base URI: 
 개발자: 박상수
 
-- [Paste Your Document In Here](#paste-your-document-in-here)
-  * [And a table of contents](#and-a-table-of-contents)
-  * [On the right](#on-the-right)
+## 홈
+- [GET] 공간 등록
+- [POST] 선택된 공간 조회 
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+## 포스트 디테일
+- [POST] 세부 공간 등록
+- [GET] 세부 공간 조회
+  
+- [POST] 세부 공간 선택 등록
+- [GET] 세부 공간 선택 조회
+  
+- [POST] 편의시설 등록
+  
+- [POST] 해시태그 등록
+- [GET] 해시태그 조회 
+
+## 배너
+- [POST] 배너 사진 등록
+- [GET] 배너 사진 조회 
+
