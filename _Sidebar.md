@@ -1,4 +1,7 @@
-# 홈
+# API 명세서
+- [설명](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki) 
+
+## 홈
 - [GET] [공간 등록](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%EA%B3%B5%EA%B0%84-%EB%93%B1%EB%A1%9D)
 - [POST] [선택된 공간 조회](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%EC%84%A0%ED%83%9D%EB%90%9C-%EA%B3%B5%EA%B0%84-%EC%A1%B0%ED%9A%8C)
 
