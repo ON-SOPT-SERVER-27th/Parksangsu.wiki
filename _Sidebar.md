@@ -1,3 +1,5 @@
+## API 명세서
+
 ## 개요
 - [개요](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki) 
 
