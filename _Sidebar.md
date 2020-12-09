@@ -1,7 +1,7 @@
 # API 명세서
 
 ## 개요
-- [READ ONLY] [개요](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki) 
+- [개요](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki) 
 
 ## 홈
 - [GET] [공간 등록](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%EA%B3%B5%EA%B0%84-%EB%93%B1%EB%A1%9D)
