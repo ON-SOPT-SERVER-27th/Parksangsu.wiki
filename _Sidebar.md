@@ -20,7 +20,6 @@
     
 
 - [POST] [해시태그 등록](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EB%93%B1%EB%A1%9D)
-- [GET] [해시태그 조회](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EC%A1%B0%ED%9A%8C) 
 
 ## 배너
 - [POST] [배너 사진 등록](https://github.com/ON-SOPT-SERVER-3/Parksangsu/wiki/%EB%B0%B0%EB%84%88-%EC%82%AC%EC%A7%84-%EB%93%B1%EB%A1%9D)
